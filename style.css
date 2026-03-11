@@ -1,0 +1,29 @@
+body.bg-purple {
+  background-color: #5c1983;
+}
+
+.todo-card {
+  max-width: 500px;
+  background-color: #fff;
+}
+
+.btn-purple {
+  background-color: #5c1983;
+  color: white;
+  border: none;
+}
+
+.btn-purple:hover {
+  background-color: #472057;
+}
+
+.completed {
+  text-decoration: line-through;
+  color: gray;
+}
+
+.list-group-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
